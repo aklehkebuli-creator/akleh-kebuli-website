@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Akleh Kebuli"
+version = "1.0.0"
+id = "artifacts/akleh-kebuli"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22622
+
+[services.development]
+run = "pnpm --filter @workspace/akleh-kebuli run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/akleh-kebuli", "run", "build" ]
+publicDir = "artifacts/akleh-kebuli/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22622"
+BASE_PATH = "/"

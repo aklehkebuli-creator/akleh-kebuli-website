@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "bOj7h7AGL-nzIcqNV52by"
+uri = "file://artifacts/akleh-kebuli/src/assets/images/hero.png"
+type = "image"
+title = "Hero background"
+
+[[generated]]
+id = "Ylt6MOO_GjbbSLzPUC6P9"
+uri = "file://artifacts/akleh-kebuli/src/assets/images/menu-ayam.png"
+type = "image"
+title = "Chicken Kebuli"
+
+[[generated]]
+id = "rQxoMBSgGHeFQJ5B1ajTv"
+uri = "file://artifacts/akleh-kebuli/src/assets/images/menu-kambing.png"
+type = "image"
+title = "Lamb Kebuli"
+
+[[generated]]
+id = "XXP2qcyxPlIrofesLphtd"
+uri = "file://artifacts/akleh-kebuli/src/assets/images/about.png"
+type = "image"
+title = "About ingredients"
+
+[[generated]]
+id = "26f7Ace-NvLsw5FiGIltD"
+uri = "file://artifacts/akleh-kebuli/src/assets/images/gallery-1.png"
+type = "image"
+title = "Gallery rice close up"
+
+[[generated]]
+id = "oZWCb26LMcs_5_d3q4w1s"
+uri = "file://artifacts/akleh-kebuli/src/assets/images/gallery-2.png"
+type = "image"
+title = "Gallery dining table"
+
+[[generated]]
+id = "xpllrwbJFzRXr4otXhkj7"
+uri = "file://artifacts/akleh-kebuli/src/assets/images/gallery-3.png"
+type = "image"
+title = "Gallery spices"
+
+[[generated]]
+id = "L8ghitXFNYF2M-jqexxFi"
+uri = "file://artifacts/akleh-kebuli/src/assets/images/gallery-4.png"
+type = "image"
+title = "Gallery pouring ghee"
+
+[[generated]]
+id = "EOCaF__Qj0qbGjUw8Snow"
+uri = "file://artifacts/akleh-kebuli/src/assets/images/ig-1.png"
+type = "image"
+title = "Instagram coffee dates"
+
+[[generated]]
+id = "_EeBdr1yE16ZjEEdICxCS"
+uri = "file://artifacts/akleh-kebuli/src/assets/images/ig-2.png"
+type = "image"
+title = "Instagram garnishing"

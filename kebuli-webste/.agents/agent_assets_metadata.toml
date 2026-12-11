@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "1JLZ3d0hKb49VXB56PVM-"
+uri = "file://artifacts/akleh-kebuli/public/images/hero-kebuli.png"
+type = "image"
+title = "Hero Nasi Kebuli spread"
+
+[[generated]]
+id = "oFgl4oY6_mAOClS3XmThV"
+uri = "file://artifacts/akleh-kebuli/public/images/spices.png"
+type = "image"
+title = "Warm exotic spices"
+
+[[generated]]
+id = "GNqGoFJ27b6wREcBwaydn"
+uri = "file://artifacts/akleh-kebuli/public/images/menu-kambing.png"
+type = "image"
+title = "Nasi Kebuli Kambing plate"
+
+[[generated]]
+id = "4PRGuy0OkCWJQoXH4SCbP"
+uri = "file://artifacts/akleh-kebuli/public/images/menu-ayam.png"
+type = "image"
+title = "Nasi Kebuli Ayam plate"
